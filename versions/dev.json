@@ -3,8 +3,8 @@
 	"description": "Development version of Migot. May not compile!",
 	"refs": {
 		"BuildData": "838b40587fa7a68a130b75252959bc8a3481d94f",
-		"Bukkit": "85cd971fec9ada4d40aecb429ba35a71b620fe2d",
-		"CraftBukkit": "9cd11117feca7bc870b39d06ddcadf80113a6c1d",
+		"Bukkit": "31d4f76a1510fa4810a917af05eeceec03d4b98a",
+		"CraftBukkit": "62a216966f980addcd14deb1a9ed0ab146fd3ddf",
 		"Migot": "49e9e2eb7a1155345d8b0fc33158c9e688cf7338"
 	}
 }
